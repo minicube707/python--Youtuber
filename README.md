@@ -50,7 +50,7 @@ Each channel has its own folder, and most contain a README linking every project
 
 ### ▸ [**Coder Space**](<Coder Space/README.md>)
 
-[![YouTube](https://img.shields.io/badge/YouTube-CoderSpace-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@CoderSpaceChannel)
+[![YouTube](https://img.shields.io/badge/YouTube-CoderSpace-FF0000?logo=youtube&logoColor=white)](https://www.youtubxe.com/@CoderSpaceChannel)
 [![GitHub](https://img.shields.io/badge/GitHub-CoderSpace-181717?logo=github&logoColor=white)](https://github.com/StanislavPetrovV)
 
 
@@ -65,22 +65,6 @@ Each channel has its own folder, and most contain a README linking every project
 [![YouTube](https://img.shields.io/badge/YouTube-NicholasRenotte-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/c/nicholasrenotte)
 [![GitHub](https://img.shields.io/badge/GitHub-NicholasRenotte-181717?logo=github&logoColor=white)](https://github.com/nicknochnack)
 
-
-### ▸ [**Bot Academy**](<Bot Academy/README.md>)
-
-[![YouTube](https://img.shields.io/badge/YouTube-BotAcademy-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@BotAcademyYT)
-
-
-### ▸ [**Auctux**](<Auctux/README.md>)
-
-[![YouTube](https://img.shields.io/badge/YouTube-Auctux-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@Auctux)
-[![GitHub](https://img.shields.io/badge/GitHub-Auctux-181717?logo=github&logoColor=white)](https://github.com/Josephbakulikira)
-
-
-### ▸ [**FormationVideo**](<FormationVideo/README.md>)
-
-[![YouTube](https://img.shields.io/badge/YouTube-FormationVideo-FF0000?logo=youtube&logoColor=white)](https://www.youtube.com/@EvoluNoob)
-[![GitHub](https://img.shields.io/badge/GitHub-FormationVideo-181717?logo=github&logoColor=white)](https://github.com/jasonchampagne)
 
 ---
 
