@@ -1,55 +1,23 @@
-# 📘 Python Learning Projects – Bot Academy
+# 📘 Bot Academy
 
-A curated collection of **Python learning projects and experiments** inspired by high-quality tutorials from the **Bot Academy** YouTube channel.  
-Each folder contains a hands-on project focused on artificial intelligence, simulations, and core programming concepts, built as part of a personal learning journey.
+> Neural network fundamentals.
 
----
+[![YouTube](https://img.shields.io/badge/YouTube-Bot%20Academy-red?logo=youtube)](https://www.youtube.com/@BotAcademyYT)
 
-## 🎯 Objectives
+**1 entry** · 0 playlists · 1 video
 
-- Learn Python through **practical AI-oriented projects**
-- Understand the **fundamentals of neural networks**
-- Practice mathematical reasoning and algorithmic thinking
-- Recreate and adapt projects from trusted educational tutorials
-- Experiment, refactor, and extend existing implementations
+[⬅ Back to the main index](../README.md)
 
 ---
 
-## 📂 Repository Structure
+## 🎬 Videos
 
-Each directory corresponds to a standalone project or concept.
+### 🧠 Neural Networks
 
-> ⚠️ Folder names are intentionally kept unchanged to match the original learning structure and tutorial resources.
+> Building and training neural networks, from scratch to chatbots.
 
----
-
-## 🧠 Topics & Resources
-
-### 🔹 Neural Network Basics
-📁 `Neuron network/`  
-🎥 Tutorial: https://youtu.be/9RN2Wr8xvro  
+- [Neural Network Basics](https://youtu.be/9RN2Wr8xvro) → [`Neuron network/`](<Neuron network>)
 
 ---
 
-## 🚀 How to Use This Repository
-
-1. Choose a project folder
-2. Watch the linked Bot Academy tutorial
-3. Run the Python scripts
-4. Explore how the code works
-5. Modify, optimize, or extend the project
-
----
-
-## 📌 Notes
-
-- This repository is **for educational purposes only**
-- Implementations may differ from the original tutorials
-- Some projects are simplified or adapted for learning
-- All original concepts and inspiration belong to their respective authors
-
----
-
-## ⭐ Acknowledgements
-
-Huge thanks to **Bot Academy** for producing clear, beginner-friendly, and high-quality tutorials that make complex AI concepts accessible and enjoyable.
+> Code may differ from the tutorials; everything here is for **educational purposes only** and all credit goes to **Bot Academy**.

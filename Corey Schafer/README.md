@@ -1,91 +1,77 @@
-# 📘 Python Learning Projects – Corey Schafer
+# 📘 Corey Schafer
 
-A curated collection of Python projects and experiments based on high-quality tutorials from the **Corey Schafer** YouTube channel.  
-Each folder corresponds to a specific topic explored while learning Python and advanced programming concepts.
+> Core and advanced Python concepts.
 
----
+[![YouTube](https://img.shields.io/badge/YouTube-Corey%20Schafer-red?logo=youtube)](https://www.youtube.com/@coreyms) [![GitHub](https://img.shields.io/badge/GitHub-CoreyMSchafer-181717?logo=github)](https://github.com/CoreyMSchafer)
 
-## 🎯 Objectives
+**13 entries** · 0 playlists · 13 videos
 
-- 📚 Learn Python through **practical, real-world examples**
-- 🧠 Deepen understanding of **core and advanced Python concepts**
-- 🧪 Experiment with code beyond the original tutorials
-- 🛠 Build a personal reference of reusable Python patterns
-- 🚀 Improve code quality, structure, and readability over time
+[⬅ Back to the main index](../README.md)
 
 ---
 
-## 📂 Repository Structure
+## 🎬 Videos
 
+### ⚙️ Concurrency
 
-> ⚠️ Folder names are kept as-is to reflect the original learning structure.
+> Running code in parallel or concurrently: threads, processes and async.
 
----
-
-## 🧠 Topics & Resources
-
-### ⚙️ Concurrency & Performance
-- **MultiProcessing** → `MultiProcessing/`   
-https://www.youtube.com/watch?v=fKl2JW_qrso
-- **Thread** → `Thread/`  
-https://www.youtube.com/watch?v=IEEhzQoKtQU
-- **Subprocess** → `Subprocess/`  
-https://www.youtube.com/watch?v=2Fp1N6dof0Y
-- **OS** → `OS/`  
-https://www.youtube.com/watch?v=tJxcKyFMTGo
-- **AsyncIO** → `AsyncIO/`  
-https://www.youtube.com/watch?v=oAkLSJNr5zY
+- [MultiProcessing](https://www.youtube.com/watch?v=fKl2JW_qrso) → [`MultiProcessing/`](<MultiProcessing>)
+- [Thread](https://www.youtube.com/watch?v=IEEhzQoKtQU) → [`Thread/`](<Thread>)
+- [AsyncIO](https://www.youtube.com/watch?v=oAkLSJNr5zY) → [`AsyncIO/`](<AsyncIO>)
 
 ---
 
-### 🧪 Testing & Quality
-- **Unit Test** → `Unit Test/`  
-  https://www.youtube.com/watch?v=6tNS--WetLI
-- **Logging Basic** → `Logging Basic/`  
-  https://www.youtube.com/watch?v=-ARI4Cz-awo
-- **Logging Advanced** → `Logging Advanced/`  
-  https://www.youtube.com/watch?v=jxmzY9soFXg
+### 💻 System
+
+> Interacting with the operating system and external programs.
+
+- [Subprocess](https://www.youtube.com/watch?v=2Fp1N6dof0Y) → [`Subprocess/`](<Subprocess>)
+- [OS](https://www.youtube.com/watch?v=tJxcKyFMTGo) → [`OS/`](<OS>)
 
 ---
 
-### 🧠 Python Internals & Extensions
-- **UV** → `UV/`  
-https://www.youtube.com/watch?v=AMdG7IjgSPM
+### 🧪 Testing
+
+> Writing unit tests to keep code reliable.
+
+- [Unit Test](https://www.youtube.com/watch?v=6tNS--WetLI) → [`Unit Test/`](<Unit Test>)
 
 ---
 
-### 🌐 Networking & Web
-- **Requests** → `Requests/`  
-https://www.youtube.com/watch?v=tb8gHvYlCFs  
-- **DotEnv** → `DotEnv/`  
-https://www.youtube.com/watch?v=PYuTzLswn_Y
+### 📝 Logging
+
+> Recording what a program does, from basics to advanced configuration.
+
+- [Logging Basic](https://www.youtube.com/watch?v=-ARI4Cz-awo) → [`Logging Basic/`](<Logging Basic>)
+- [Logging Advanced](https://www.youtube.com/watch?v=jxmzY9soFXg) → [`Logging Advanced/`](<Logging Advanced>)
 
 ---
 
-### 🧩 Main
-- **Main** → `Main/`  
-https://www.youtube.com/watch?v=sugvnHA7ElY
-- **Librarie** → `Librarie/`  
-https://www.youtube.com/watch?v=CqvZ3vGoGs0
----
+### 🛠️ Tooling & Config
 
-## 🚀 How to Use This Repository
+> Dependency management and environment configuration.
 
-1. Choose a topic folder
-2. Watch the linked Corey Schafer video
-3. Run and explore the code
-4. Extend or refactor the implementation
+- [UV](https://www.youtube.com/watch?v=AMdG7IjgSPM) → [`UV/`](<UV>)
+- [DotEnv](https://www.youtube.com/watch?v=PYuTzLswn_Y) → [`DotEnv/`](<DotEnv>)
 
 ---
 
-## 📌 Notes
+### 🌐 HTTP
 
-- This repository is **for educational purposes only**
-- Code may differ slightly from the original tutorials
-- All credit goes to **Corey Schafer**
+> Talking to web services from Python.
+
+- [Requests](https://www.youtube.com/watch?v=tb8gHvYlCFs) → [`Requests/`](<Requests>)
 
 ---
 
-## ⭐ Acknowledgements
+### 🐍 Python Basics
 
-Thanks to **Corey Schafer** for producing high-quality programming tutorials.
+> Fundamentals of how Python programs and libraries are organised.
+
+- [Main](https://www.youtube.com/watch?v=sugvnHA7ElY) → [`Main/`](<Main>)
+- [Librarie](https://www.youtube.com/watch?v=CqvZ3vGoGs0) → [`Librarie/`](<Librarie>)
+
+---
+
+> Code may differ from the tutorials; everything here is for **educational purposes only** and all credit goes to **Corey Schafer**.

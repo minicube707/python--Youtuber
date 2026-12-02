@@ -1,150 +1,137 @@
-# 📘 Python Learning Projects – Tech with Tim
+# 📘 Tech with Tim
 
-A curated collection of Python projects and experiments based on high-quality tutorials from the **Tech with Tim** YouTube channel.  
-Each folder represents a specific concept, project, or programming topic explored while learning Python from **intermediate to advanced levels**.
+> Pygame, machine learning, web and LLM agents.
 
----
+[![YouTube](https://img.shields.io/badge/YouTube-Tech%20With%20Tim-red?logo=youtube)](https://www.youtube.com/@TechWithTim) [![GitHub](https://img.shields.io/badge/GitHub-techwithtim-181717?logo=github)](https://github.com/techwithtim)
 
-## 🎯 Objectives
+**29 entries** · 10 playlists · 19 videos
 
-- Strengthen Python fundamentals and intermediate concepts  
-- Improve **problem-solving** and algorithmic thinking  
-- Learn **game development** with Pygame  
-- Explore **machine learning** and **neural networks**  
-- Build hands-on projects following real-world tutorials  
-- Maintain a clean and well-structured learning repository  
+[⬅ Back to the main index](../README.md)
 
 ---
 
-## 📂 Repository Structure
-
-Each folder contains:
-- Python source code from the tutorial
-- Personal experiments or improvements
-- Refactoring and comments when relevant
-
-> ⚠️ Folder names are kept as-is to reflect the original learning structure.
-
----
-
-## 🧠 Playlists & Learning Paths
+## 📺 Playlists
 
 ### 🤖 Machine Learning
-- **Machine Learning Playlist**  → `Machine Learning/`  
-  https://www.youtube.com/watch?v=ujTCoH21GlA&list=PLzMcBGfZo4-mP7qA9cagf68V06sko5otr
+
+> Classic machine learning algorithms and how to apply them.
+
+- [Machine Learning Playlist](https://www.youtube.com/watch?v=ujTCoH21GlA&list=PLzMcBGfZo4-mP7qA9cagf68V06sko5otr) → [`Machine Learning/`](<Machine Learning>)
+
+---
 
 ### 🧠 Neural Networks
-- **Neural Networks Playlist**  → `Neural Networks/`  
-  http://youtube.com/watch?v=OS0Ddkle0o4&list=PLzMcBGfZo4-lak7tiFDec5_ZMItiIIfmj
 
-- **Chat Bot Tutorial Playlist**  → `Chat Bot Tutorial/`  
-  https://youtube.com/watch?v=wypVcNIH6D4?list=PLzMcBGfZo4-ndH9FoC4YWHGXG5RZekt-Q
+> Building and training neural networks, from scratch to chatbots.
+
+- [Neural Networks Playlist](http://youtube.com/watch?v=OS0Ddkle0o4&list=PLzMcBGfZo4-lak7tiFDec5_ZMItiIIfmj) → [`Neural Network/`](<Neural Network>)
+- [Chat Bot Tutorial Playlist](https://youtube.com/watch?v=wypVcNIH6D4?list=PLzMcBGfZo4-ndH9FoC4YWHGXG5RZekt-Q) → [`Chat Bot Tutorial/`](<Chat Bot Tutorial>)
+
+---
 
 ### 🧩 Programming Problems
-- **Programming Challenges Playlist**  → `Programming Problem/`  
-  https://www.youtube.com/watch?v=nfOCvysoTjA&list=PLzMcBGfZo4-l73euhrUu0exrXc_1HQPV0
 
-### 🎮 Game Development (Pygame) 
-- **Pygame Playlist**  → `Pygame/`  
-  https://www.youtube.com/watch?v=i6xMBig-pP4&list=PLzMcBGfZo4-lp3jAExUCewBfMx3UZFkh5
+> Coding challenges to sharpen problem solving and algorithmic thinking.
 
-- **Car Racing**  → `Car Racing/`  
-  https://www.youtube.com/watch?v=L3ktUWfAMPg&list=PLzMcBGfZo4-kmY7Nh4kI9kPPnxJ5JMRPj
+- [Programming Challenges Playlist](https://www.youtube.com/watch?v=nfOCvysoTjA&list=PLzMcBGfZo4-l73euhrUu0exrXc_1HQPV0) → [`Programming Problem/`](<Programming Problem>)
 
-- **Online Game**  → `Online Game/`  
-  https://www.youtube.com/watch?v=_fx7FQ3SP0U&list=PLzMcBGfZo4-kR7Rh-7JCVDN8lm3Utumvq
+---
+
+### 🎮 Pygame
+
+> 2D games and graphics built with Pygame, including a multiplayer game.
+
+- [Pygame Playlist](https://www.youtube.com/watch?v=i6xMBig-pP4&list=PLzMcBGfZo4-lp3jAExUCewBfMx3UZFkh5) → [`Pygame/`](<Pygame>)
+- [Car Racing](https://www.youtube.com/watch?v=L3ktUWfAMPg&list=PLzMcBGfZo4-kmY7Nh4kI9kPPnxJ5JMRPj) → [`Car Racing/`](<Car Racing>)
+- [Online Game](https://www.youtube.com/watch?v=_fx7FQ3SP0U&list=PLzMcBGfZo4-kR7Rh-7JCVDN8lm3Utumvq) → [`Online Game/`](<Online Game>)
+
+---
 
 ### 🐍 Python Intermediate
-- **Python Intermediate Playlist**  → `Python Intermediate/`    
-  https://www.youtube.com/watch?v=0VdzZQdaZ28&list=PLzMcBGfZo4-nhWva-6OVh1yKWHBs4o_tv
 
-### 🌐 Networking & Web
-- **Beautiful Soup**  → `Beautiful Soup/`  
-  https://www.youtube.com/watch?v=gRLHr664tXA&list=PLzMcBGfZo4-lSq2IDrA6vpZEV92AmQfJK
+> Intermediate language features beyond the basics.
 
-- **Selenium Playlist**  → `Selenium Playlist/`  
-  https://www.youtube.com/watch?v=Xjv1sY630Uc&list=PLzMcBGfZo4-n40rB1XaJ0ak1bemvlqumQ
+- [Python Intermediate Playlist](https://www.youtube.com/watch?v=0VdzZQdaZ28&list=PLzMcBGfZo4-nhWva-6OVh1yKWHBs4o_tv) → [`Python Intermediare/`](<Python Intermediare>)
 
 ---
 
-## 🎥 Individual Projects & Videos
+### 🕸️ Web Scraping
+
+> Extracting data from websites with Beautiful Soup and Selenium.
+
+- [Beautiful Soup](https://www.youtube.com/watch?v=gRLHr664tXA&list=PLzMcBGfZo4-lSq2IDrA6vpZEV92AmQfJK) → [`Beautiful Soup/`](<Beautiful Soup>)
+- [Selenium Playlist](https://www.youtube.com/watch?v=Xjv1sY630Uc&list=PLzMcBGfZo4-n40rB1XaJ0ak1bemvlqumQ) → [`Selenium Playlist/`](<Selenium Playlist>)
+
+---
+
+## 🎬 Videos
 
 ### 🧪 Simulations & Algorithms
-- **Conway’s Game of Life** → `Conway Game/`  
-  https://www.youtube.com/watch?v=YDKuknw9WGs
-- **Maze Generator & Solver** → `Maze/`  
-  https://www.youtube.com/watch?v=JtiK0DOeI4A
+
+> Visual simulations of classic algorithms and physical systems.
+
+- [Conway’s Game of Life](https://www.youtube.com/watch?v=YDKuknw9WGs) → [`Conway Game/`](<Conway Game>)
+- [Maze Generator & Solver](https://www.youtube.com/watch?v=JtiK0DOeI4A) → [`Maze/`](<Maze>)
+- [Solar System Simulation](https://www.youtube.com/watch?v=WTLPmUHTPqo) → [`Solar System/`](<Solar System>)
 
 ---
 
-### 🌌 Visual & Physics Projects
-- **Solar System Simulation**  → `Solar System/`   
-  https://www.youtube.com/watch?v=WTLPmUHTPqo
-- **Space Invaders Game**  → `Space Invaders/`   
-  https://www.youtube.com/watch?v=Q-__8Xw9KTM
+### 🎮 Games
+
+> Complete games built step by step.
+
+- [Space Invaders Game](https://www.youtube.com/watch?v=Q-__8Xw9KTM) → [`Space Invader/`](<Space Invader>)
 
 ---
 
-### ⚙️ Utilities & Tools
-- **UV**  → `UV/`  
-  https://www.youtube.com/watch?v=6pttmsBSi8M
-- **Decorators**  → `Decorators/`   
-  https://www.youtube.com/watch?v=JgxCY-tbWHA
-- **Dunder**  → `Dunder/`   
-  https://www.youtube.com/watch?v=qqp6QN20CpE
-- **Logging**  → `Logging/`   
-  https://www.youtube.com/watch?v=urrfJgHwIJA
+### 🐍 Python Internals
+
+> How Python works under the hood: data model, decorators, modules and validation.
+
+- [Decorators](https://www.youtube.com/watch?v=JgxCY-tbWHA) → [`Decorators/`](<Decorators>)
+- [Dunder](https://www.youtube.com/watch?v=qqp6QN20CpE) → [`Dunder/`](<Dunder>)
 
 ---
 
-### 🌐 Networking & Web
-- **Requests** → `Requests/`    
-  https://www.youtube.com/watch?v=Xnbef8F_Yfc
-- **Selenium Tutorial**  → `Selenium Tutorial`   
-  https://www.youtube.com/watch?v=NB8OceGZGjA
-- **Socket**  → `Socket`   
-  https://www.youtube.com/watch?v=3QiPPX-KeSc
+### 🛠️ Tooling
+
+> Tools that make Python projects easier to manage and debug.
+
+- [UV](https://www.youtube.com/watch?v=6pttmsBSi8M) → [`UV/`](<UV>)
+- [Logging](https://www.youtube.com/watch?v=urrfJgHwIJA) → [`Logging/`](<Logging>)
 
 ---
 
-### 🦙 LLM
-- **Ollama Tutorial** → `Ollama Tutorial/`  
-  https://www.youtube.com/watch?v=UtSSMs6ObqY
-- **Local AI Agent With RAG** → `Local AI Agent With RAG/`  
-  https://www.youtube.com/watch?v=E4l91XKQSgw
-- **MCP Server** → `MCP Server/`  
-  https://www.youtube.com/watch?v=-8k9lGpGQ6g
-- **LangChain** → `LangChain/`  
-  https://www.youtube.com/watch?v=mrjq3lFz23s
-- **AI Agent with LangChain** → `AI Agent with LangChain/`  
-  https://www.youtube.com/watch?v=bTMPwUgLZf0
-- **AI Agent with Pydantic** → `AI Agent with Pydantic/`  
-  https://www.youtube.com/watch?v=ByWCsa8DbF8
-- **Langchain Transformers** → `Langchain Transformers/`  
-  https://www.youtube.com/watch?v=1h6lfzJ0wZw
-- **Agentic Harness** → `Agentic Harness/`  
-  https://www.youtube.com/watch?v=H5o1P8RMiMw
+### 🌐 Web & Networking
+
+> HTTP requests, browser automation and low-level sockets.
+
+- [Requests](https://www.youtube.com/watch?v=Xnbef8F_Yfc) → [`Requests/`](<Requests>)
+- [Selenium Tutorial](https://www.youtube.com/watch?v=NB8OceGZGjA) → [`Selenium Tutorial/`](<Selenium Tutorial>)
+- [Socket](https://www.youtube.com/watch?v=3QiPPX-KeSc) → [`Socket/`](<Socket>)
 
 ---
 
-## 🚀 How to Use This Repository
+### 🦙 Local LLMs & RAG
 
-1. Choose a topic or project folder  
-2. Watch the linked **Tech with Tim** video  
-3. Run and explore the code  
-4. Modify, extend, or optimize the implementation  
+> Running language models locally and grounding them on your own documents.
 
----
-
-## 📌 Notes
-
-- This repository is **for educational purposes only**
-- Code may differ slightly from the original tutorials
-- The main goal is learning through experimentation
-- All credit goes to **Tech with Tim**
+- [Ollama Tutorial](https://www.youtube.com/watch?v=UtSSMs6ObqY) → [`Ollama Tutorial/`](<Ollama Tutorial>)
+- [Local AI Agent With RAG](https://www.youtube.com/watch?v=E4l91XKQSgw) → [`Local AI Agent With RAG/`](<Local AI Agent With RAG>)
 
 ---
 
-## ⭐ Acknowledgements
+### 🤖 AI Agents
 
-Thanks to **Tech with Tim** for producing clear, practical, and high-quality programming tutorials.
+> LLM agents, tool calling and the frameworks around them (LangChain, Pydantic AI, MCP).
+
+- [MCP Server](https://www.youtube.com/watch?v=-8k9lGpGQ6g) → [`MCP Server/`](<MCP Server>)
+- [LangChain](https://www.youtube.com/watch?v=mrjq3lFz23s) → [`LangChain/`](<LangChain>)
+- [AI Agent with LangChain](https://www.youtube.com/watch?v=bTMPwUgLZf0) → [`AI Agent with LangChain/`](<AI Agent with LangChain>)
+- [AI Agent with Pydantic](https://www.youtube.com/watch?v=ByWCsa8DbF8) → [`AI Agent with Pydantic/`](<AI Agent with Pydantic>)
+- [Langchain Transformers](https://www.youtube.com/watch?v=1h6lfzJ0wZw) → [`Langchain Transformers/`](<Langchain Transformers>)
+- [Agentic Harness](https://www.youtube.com/watch?v=H5o1P8RMiMw) → [`Agentic Harness/`](<Agentic Harness>)
+
+---
+
+> Code may differ from the tutorials; everything here is for **educational purposes only** and all credit goes to **Tech with Tim**.

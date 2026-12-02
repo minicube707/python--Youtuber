@@ -1,52 +1,23 @@
-# 📘 Python Learning Projects – Nicholas Renotte
+# 📘 Nicholas Renotte
 
-A curated collection of Python projects and experiments based on high-quality tutorials from the **Nicholas Renotte** YouTube channel.  
-Each folder corresponds to a specific topic explored while learning Python and advanced programming concepts.
+> Machine learning with TensorFlow.
 
----
+[![YouTube](https://img.shields.io/badge/YouTube-Nicholas%20Renotte-red?logo=youtube)](https://www.youtube.com/c/nicholasrenotte) [![GitHub](https://img.shields.io/badge/GitHub-nicknochnack-181717?logo=github)](https://github.com/nicknochnack)
 
-## 🎯 Objectives
+**1 entry** · 0 playlists · 1 video
 
-- Learn Python through practical, hands-on projects  
-- Explore machine learning and AI concepts  
-- Reproduce and understand real-world tutorial implementations  
-- Improve code structure, readability, and best practices  
+[⬅ Back to the main index](../README.md)
 
 ---
 
-## 📂 Repository Structure
+## 🎬 Videos
 
-Each folder represents a specific learning topic or tutorial.
+### 🖼️ Image Classification
 
-> ⚠️ Folder names are intentionally kept as-is to reflect the original learning structure.
+> Classifying images with a convolutional neural network.
 
----
-
-### 🤖 Machine Learning & AI
-
-- **TensorFlow CNN** → `CNN/`  
-  🎥 Tutorial: https://youtu.be/jztwpsIzEGc  
-  🔗 Reference: https://github.com/nicknochnack/ImageClassification  
+- [TensorFlow CNN](https://youtu.be/jztwpsIzEGc) ([source repo](https://github.com/nicknochnack/ImageClassification)) → [`CNN/`](<CNN>)
 
 ---
 
-## 🚀 How to Use This Repository
-
-1. Choose a topic folder  
-2. Watch the linked Nicholas Renotte tutorial  
-3. Run and explore the code  
-4. Extend, refactor, or experiment with the implementation  
-
----
-
-## 📌 Notes
-
-- This repository is **for educational purposes only**  
-- Code may differ slightly from the original tutorials  
-- All credit for the tutorials goes to **Nicholas Renotte**  
-
----
-
-## ⭐ Acknowledgements
-
-Special thanks to **Nicholas Renotte** for producing high-quality and accessible programming tutorials.
+> Code may differ from the tutorials; everything here is for **educational purposes only** and all credit goes to **Nicholas Renotte**.

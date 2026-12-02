@@ -1,67 +1,32 @@
-# 📘 Python Learning Projects – Clear Code
+# 📘 Clear Code
 
-A curated collection of **Python learning projects and experiments** inspired by high-quality tutorials from the **Clear Code** YouTube channel.  
-Each folder contains a hands-on project focused on game development, simulations, or core programming concepts, built as part of a personal learning journey.
+> Game development, physics and simulations.
 
----
+[![YouTube](https://img.shields.io/badge/YouTube-Clear%20Code-red?logo=youtube)](https://www.youtube.com/@ClearCode) [![GitHub](https://img.shields.io/badge/GitHub-clear--code--projects-181717?logo=github)](https://github.com/clear-code-projects)
 
-## 🎯 Objectives
+**3 entries** · 0 playlists · 3 videos
 
-- Learn Python through **practical, project-based examples**
-- Improve understanding of **game loops, physics, and simulations**
-- Practice clean code and structured programming
-- Recreate and adapt projects from trusted tutorials
-- Experiment, refactor, and extend existing implementations
+[⬅ Back to the main index](../README.md)
 
 ---
 
-## 📂 Repository Structure
+## 🎬 Videos
 
-Each directory corresponds to a standalone project or concept.
+### ⚙️ Physics & Simulation
 
-> ⚠️ Folder names are intentionally kept unchanged to match the original learning structure and tutorial resources.
+> Collisions and robot simulation.
 
----
-
-## 🧠 Topics & Resources
-
-###  Engine Collision
-📁 `Engine colision/`  
-🎥 Tutorial: https://www.youtube.com/watch?v=W9uKzPFS1CI  
+- [Engine Collision](https://www.youtube.com/watch?v=W9uKzPFS1CI) → [`Engine colision/`](<Engine colision>)
+- [Roomba Bot Simulation](https://www.youtube.com/watch?v=8SigT_jhz4I) → [`Roomba bot/`](<Roomba bot>)
 
 ---
 
-###  Roomba Bot Simulation
-📁 `Roomba bot/`  
-🎥 Tutorial: https://www.youtube.com/watch?v=8SigT_jhz4I  
+### 🎮 Games
+
+> Complete games built step by step.
+
+- [Space Invaders](https://www.youtube.com/watch?v=o-6pADy5Mdg) → [`Space-invaders-main/`](<Space-invaders-main>)
 
 ---
 
-###  Space Invaders
-📁 `Space-invaders-main/`  
-🎥 Tutorial: https://www.youtube.com/watch?v=o-6pADy5Mdg  
-
----
-
-## 🚀 How to Use This Repository
-
-1. Choose a project folder
-2. Watch the linked Clear Code tutorial
-3. Run the Python scripts
-4. Explore how the code works
-5. Modify, optimize, or extend the project
-
----
-
-## 📌 Notes
-
-- This repository is **for educational purposes only**
-- Implementations may differ from the original tutorials
-- Some projects are simplified or adapted for learning
-- All original concepts and inspiration belong to their respective authors
-
----
-
-## ⭐ Acknowledgements
-
-Huge thanks to **Clear Code** for producing clear, beginner-friendly, and high-quality Python tutorials that make learning programming both accessible and enjoyable.
+> Code may differ from the tutorials; everything here is for **educational purposes only** and all credit goes to **Clear Code**.
