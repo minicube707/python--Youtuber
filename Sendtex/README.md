@@ -27,7 +27,7 @@
 
 - [Neural Networks](https://www.youtube.com/watch?v=Wo5dMEP_BbI&list=PLQVvvaa0QuDcjD5BAw2DxE6OF2tius3V3) → [`Neural Network/`](<Neural Network>)
 - [PyTorch](https://www.youtube.com/watch?v=BzcBsTou0C0&list=PLQVvvaa0QuDdeMyHEYc0gxFpYwHY2Qfdh) → [`Pytorch/`](<Pytorch>)
-
+- [Deep Learning Chatbot](https://www.youtube.com/watch?v=dvOnYLDg8_Y&list=PLQVvvaa0QuDdc2k5dwtDTyT9aCja0on8j) → [`Deep Learning Chatbot/`](<Deep Learning Chatbot>)
 ---
 
 ### 💰 Finance

@@ -1,0 +1,11 @@
+# Dataset
+*.db
+*.sqlite
+
+# Training data
+*.from
+*.to
+
+# Model
+*.keras
+*.json
