@@ -1,7 +1,7 @@
 import requests
 import json
-
-MODEL = "llama3.2"
+    
+MODEL = "llama3.2:1b"
 
 # Set up the base URL for the local Ollama API
 url = "http://localhost:11434/api/chat"

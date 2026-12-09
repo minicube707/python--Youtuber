@@ -1,6 +1,6 @@
 import ollama
 
-MODEL = "llama3.2"
+MODEL = "llama3.2:1b"
 
 # Initialize the Ollama client
 client = ollama.Client()
