@@ -29,6 +29,7 @@
 - [Crash Course Pytorch](https://www.youtube.com/watch?v=uq7sbUlIDR8) → [`Crash Course Pytorch/`](<Crash Course Pytorch>)
 - [Crash Course Tensorflow](https://www.youtube.com/watch?v=72s6hJwyfDg) → [`Crash Course Tensorflow/`](<Crash Course Tensorflow>)
 - [Crash Course LangChain](https://www.youtube.com/watch?v=J7j5tCB_y4w) → [`Crash Course LangChain/`](<Crash Course LangChain>)
+- [Crash Course LangGraph](https://www.youtube.com/watch?v=uWLJAtMOVT0) → [`Crash Course LangGraph/`](<Crash Course LangGraph>)
 - [Crash Course Pydantic](https://www.youtube.com/watch?v=pXktHVUpXUc) → [`Crash Course Pydantic/`](<Crash Course Pydantic>)
 
 ---
