@@ -90,6 +90,7 @@
 
 - [Decorators](https://www.youtube.com/watch?v=JgxCY-tbWHA) → [`Decorators/`](<Decorators>)
 - [Dunder](https://www.youtube.com/watch?v=qqp6QN20CpE) → [`Dunder/`](<Dunder>)
+- [Lambda](https://www.youtube.com/watch?v=HQNiSfb795A) → [`Lambda/`](<Lambda>)
 
 ---
 
