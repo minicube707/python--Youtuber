@@ -127,6 +127,7 @@
 
 - [MCP Server](https://www.youtube.com/watch?v=-8k9lGpGQ6g) → [`MCP Server/`](<MCP Server>)
 - [LangChain](https://www.youtube.com/watch?v=mrjq3lFz23s) → [`LangChain/`](<LangChain>)
+- [LangGraph](https://www.youtube.com/watch?v=1w5cCXlh7JQ) → [`LangGraph/`](<LangGraph>)
 - [AI Agent with LangChain](https://www.youtube.com/watch?v=bTMPwUgLZf0) → [`AI Agent with LangChain/`](<AI Agent with LangChain>)
 - [AI Agent with Pydantic](https://www.youtube.com/watch?v=ByWCsa8DbF8) → [`AI Agent with Pydantic/`](<AI Agent with Pydantic>)
 - [Langchain Transformers](https://www.youtube.com/watch?v=1h6lfzJ0wZw) → [`Langchain Transformers/`](<Langchain Transformers>)
