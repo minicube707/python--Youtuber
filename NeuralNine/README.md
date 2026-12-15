@@ -4,7 +4,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-NeuralNine-red?logo=youtube)](https://www.youtube.com/@NeuralNine) [![GitHub](https://img.shields.io/badge/GitHub-NeuralNine-181717?logo=github)](https://github.com/NeuralNine)
 
-**67 entries** · 1 playlist · 66 videos
+**70 entries** · 1 playlist · 70 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -31,6 +31,7 @@
 - [Crash Course LangChain](https://www.youtube.com/watch?v=J7j5tCB_y4w) → [`Crash Course LangChain/`](<Crash Course LangChain>)
 - [Crash Course LangGraph](https://www.youtube.com/watch?v=uWLJAtMOVT0) → [`Crash Course LangGraph/`](<Crash Course LangGraph>)
 - [Crash Course Pydantic](https://www.youtube.com/watch?v=pXktHVUpXUc) → [`Crash Course Pydantic/`](<Crash Course Pydantic>)
+- [Crash Course LlamaIndex](https://youtube.com/watch?v=dkisb6FlU-g) → [`Crash Course LlamaIndex/`](<Crash Course LlamaIndex>)
 
 ---
 
