@@ -1,0 +1,12 @@
+# Dataset
+datasets/
+
+# Algorithms
+pickled_algos/
+naivebayes.pickle
+
+# Short Reviews
+short_reviews/
+
+# File
+twitter-out.txt

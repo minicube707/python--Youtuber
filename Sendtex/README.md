@@ -4,7 +4,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-Sentdex-red?logo=youtube)](https://www.youtube.com/@sentdex) [![GitHub](https://img.shields.io/badge/GitHub-Sentdex-181717?logo=github)](https://github.com/Sentdex)
 
-**8 entries** · 8 playlists · 0 videos
+**9 entries** · 9 playlists · 0 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -18,8 +18,9 @@
 
 - [Image Recognition](https://www.youtube.com/watch?v=hbL_FTEZSyY&list=PLQVvvaa0QuDffXBfcH9ZJuvctJV3OtB8A) → [`Image Recognition/`](<Image Recognition>)
 - [Machine Learning for Finance](https://www.youtube.com/watch?v=v_L9jR8P-54&list=PLQVvvaa0QuDe6ZBtkCNWNUbdaBo2vA4RO) → [`Machine Learning Finance/`](<Machine Learning Finance>)
+- [Natural Language Processing](https://www.youtube.com/watch?v=FLZvOKSCkxY&list=PLQVvvaa0QuDf2JswnfiGkliBInZnIC4HL) → [`Natural Language Processing/`](<Natural Language Processing>)
 
----
+--- 
 
 ### 🧠 Neural Networks
 
@@ -28,6 +29,7 @@
 - [Neural Networks](https://www.youtube.com/watch?v=Wo5dMEP_BbI&list=PLQVvvaa0QuDcjD5BAw2DxE6OF2tius3V3) → [`Neural Network/`](<Neural Network>)
 - [PyTorch](https://www.youtube.com/watch?v=BzcBsTou0C0&list=PLQVvvaa0QuDdeMyHEYc0gxFpYwHY2Qfdh) → [`Pytorch/`](<Pytorch>)
 - [Deep Learning Chatbot](https://www.youtube.com/watch?v=dvOnYLDg8_Y&list=PLQVvvaa0QuDdc2k5dwtDTyT9aCja0on8j) → [`Deep Learning Chatbot/`](<Deep Learning Chatbot>)
+
 ---
 
 ### 💰 Finance
