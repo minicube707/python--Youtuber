@@ -1,10 +1,8 @@
 # 📘 NeuralNine
 
-> Performance, GPU, machine learning, cryptography and networking.
-
 [![YouTube](https://img.shields.io/badge/YouTube-NeuralNine-red?logo=youtube)](https://www.youtube.com/@NeuralNine) [![GitHub](https://img.shields.io/badge/GitHub-NeuralNine-181717?logo=github)](https://github.com/NeuralNine)
 
-**70 entries** · 1 playlist · 70 videos
+**71 entries** · 1 playlist · 71 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -170,6 +168,7 @@
 - [Modules, Packages, Libraries](https://www.youtube.com/watch?v=GUXxLy68EF8) → [`Modules Vs Packages Vs Libraries/`](<Modules Vs Packages Vs Libraries>)
 - [Main](https://www.youtube.com/watch?v=lVUOrPunRxQ) → [`Main/`](<Main>)
 - [Arguments](https://www.youtube.com/watch?v=88pl8TuuKz0) → [`Argument Parsing/`](<Argument Parsing>)
+- [Statistics](https://www.youtube.com/watch?v=cECVvmFOKFc) → [`Statistics/`](<Statistics>)
 
 ---
 
