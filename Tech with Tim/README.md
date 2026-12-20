@@ -4,7 +4,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-Tech%20With%20Tim-red?logo=youtube)](https://www.youtube.com/@TechWithTim) [![GitHub](https://img.shields.io/badge/GitHub-techwithtim-181717?logo=github)](https://github.com/techwithtim)
 
-**29 entries** · 10 playlists · 19 videos
+**32 entries** · 10 playlists · 22 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -91,6 +91,7 @@
 - [Decorators](https://www.youtube.com/watch?v=JgxCY-tbWHA) → [`Decorators/`](<Decorators>)
 - [Dunder](https://www.youtube.com/watch?v=qqp6QN20CpE) → [`Dunder/`](<Dunder>)
 - [Lambda](https://www.youtube.com/watch?v=HQNiSfb795A) → [`Lambda/`](<Lambda>)
+- [Itertools](https://www.youtube.com/watch?v=p8FUoSIyIVY) → [`Itertools/`](<Itertools>)
 
 ---
 
