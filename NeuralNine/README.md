@@ -169,6 +169,7 @@
 - [Main](https://www.youtube.com/watch?v=lVUOrPunRxQ) → [`Main/`](<Main>)
 - [Arguments](https://www.youtube.com/watch?v=88pl8TuuKz0) → [`Argument Parsing/`](<Argument Parsing>)
 - [Statistics](https://www.youtube.com/watch?v=cECVvmFOKFc) → [`Statistics/`](<Statistics>)
+- [Itertools](https://www.youtube.com/watch?v=m4vnmv_S6ug) → [`Itertools/`](<Itertools>)
 
 ---
 
