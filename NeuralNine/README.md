@@ -2,7 +2,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-NeuralNine-red?logo=youtube)](https://www.youtube.com/@NeuralNine) [![GitHub](https://img.shields.io/badge/GitHub-NeuralNine-181717?logo=github)](https://github.com/NeuralNine)
 
-**71 entries** · 1 playlist · 71 videos
+**72 entries** · 1 playlist · 72 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -170,6 +170,7 @@
 - [Arguments](https://www.youtube.com/watch?v=88pl8TuuKz0) → [`Argument Parsing/`](<Argument Parsing>)
 - [Statistics](https://www.youtube.com/watch?v=cECVvmFOKFc) → [`Statistics/`](<Statistics>)
 - [Itertools](https://www.youtube.com/watch?v=m4vnmv_S6ug) → [`Itertools/`](<Itertools>)
+- [Functools](https://www.youtube.com/watch?v=FocYBzjwBEM) → [`Functools/`](<Functools>)
 
 ---
 
