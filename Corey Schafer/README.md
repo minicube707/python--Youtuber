@@ -4,7 +4,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-Corey%20Schafer-red?logo=youtube)](https://www.youtube.com/@coreyms) [![GitHub](https://img.shields.io/badge/GitHub-CoreyMSchafer-181717?logo=github)](https://github.com/CoreyMSchafer)
 
-**14 entries** · 0 playlists · 14 videos
+**15 entries** · 0 playlists · 15 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -72,6 +72,7 @@
 - [Main](https://www.youtube.com/watch?v=sugvnHA7ElY) → [`Main/`](<Main>)
 - [Librarie](https://www.youtube.com/watch?v=CqvZ3vGoGs0) → [`Librarie/`](<Librarie>)
 - [Iterators and Iterables](https://www.youtube.com/watch?v=jTYiNjvnHZY) → [`Iterators and Iterables/`](<Iterators and Iterables>)
+- [Itertools](https://www.youtube.com/watch?v=Qu3dThVy6KQ) → [`Itertools/`](<Itertools>)
 
 ---
 
