@@ -4,7 +4,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-Corey%20Schafer-red?logo=youtube)](https://www.youtube.com/@coreyms) [![GitHub](https://img.shields.io/badge/GitHub-CoreyMSchafer-181717?logo=github)](https://github.com/CoreyMSchafer)
 
-**18 entries** · 0 playlists · 18 videos
+**19 entries** · 0 playlists · 19 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -54,6 +54,7 @@
 
 - [UV](https://www.youtube.com/watch?v=AMdG7IjgSPM) → [`UV/`](<UV>)
 - [DotEnv](https://www.youtube.com/watch?v=PYuTzLswn_Y) → [`DotEnv/`](<DotEnv>)
+- [Jupyter Notebook](https://www.youtube.com/watch?v=HW29067qVWk) → [`Jupyter Notebook/`](<Jupyter Notebook>)
 
 ---
 
