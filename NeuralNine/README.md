@@ -2,7 +2,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-NeuralNine-red?logo=youtube)](https://www.youtube.com/@NeuralNine) [![GitHub](https://img.shields.io/badge/GitHub-NeuralNine-181717?logo=github)](https://github.com/NeuralNine)
 
-**72 entries** · 1 playlist · 72 videos
+**73 entries** · 1 playlist · 73 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -181,6 +181,14 @@
 - [UV](https://www.youtube.com/watch?v=l6WyNOIk0Ng) → [`UV/`](<UV>)
 - [Progress Bar](https://www.youtube.com/watch?v=x1eaT88vJUA) → [`Progress Bar/`](<Progress Bar>)
 - [Scheduling Tasks](https://www.youtube.com/watch?v=yDPQfj4bZY8) → [`Scheduling Tasks/`](<Scheduling Tasks>)
+
+---
+
+### 📓 Development Environments & Notebooks
+
+> Interactive Python environments for experimentation, data exploration, prototyping and documentation.
+
+- [Jupyter Notebook](https://www.youtube.com/watch?v=haIZWNaFW4A) → [`Jupyter Notebook/`](<Jupyter Notebook>)
 
 ---
 
