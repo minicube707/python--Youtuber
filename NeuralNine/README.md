@@ -2,7 +2,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-NeuralNine-red?logo=youtube)](https://www.youtube.com/@NeuralNine) [![GitHub](https://img.shields.io/badge/GitHub-NeuralNine-181717?logo=github)](https://github.com/NeuralNine)
 
-**73 entries** · 1 playlist · 73 videos
+**74 entries** · 1 playlist · 74 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -189,6 +189,7 @@
 > Interactive Python environments for experimentation, data exploration, prototyping and documentation.
 
 - [Jupyter Notebook](https://www.youtube.com/watch?v=haIZWNaFW4A) → [`Jupyter Notebook/`](<Jupyter Notebook>)
+- [Jupyter Lab](https://www.youtube.com/watch?v=7wf1HhYQiDg) → [`Jupyter Lab/`](<Jupyter Lab>)
 
 ---
 
