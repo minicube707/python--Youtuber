@@ -80,4 +80,12 @@
 
 ---
 
+### 🗄️ Database
+
+> Storing, querying and managing data in relational databases.
+
+- [SQLite3](https://www.youtube.com/watch?v=pd-0G0MigUA) → [`SQLite3/`](<SQLite3>)
+
+---
+
 > Code may differ from the tutorials; everything here is for **educational purposes only** and all credit goes to **Corey Schafer**.
