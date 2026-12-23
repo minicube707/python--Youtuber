@@ -4,7 +4,7 @@
 
 [![YouTube](https://img.shields.io/badge/YouTube-Sentdex-red?logo=youtube)](https://www.youtube.com/@sentdex) [![GitHub](https://img.shields.io/badge/GitHub-Sentdex-181717?logo=github)](https://github.com/Sentdex)
 
-**9 entries** · 9 playlists · 0 videos
+**11 entries** · 11 playlists · 0 videos
 
 [⬅ Back to the main index](../README.md)
 
@@ -50,4 +50,11 @@
 
 ---
 
+### 🗄️ Database
+
+> Storing, querying and managing data in relational databases.
+
+- [SQLite3](https://www.youtube.com/watch?v=o-vsdfCBpsU&list=PLQVvvaa0QuDezJh0sC5CqXLKZTSKU1YNo) → [`SQLite3/`](<SQLite3>)
+
+---
 > Code may differ from the tutorials; everything here is for **educational purposes only** and all credit goes to **Sentdex**.
